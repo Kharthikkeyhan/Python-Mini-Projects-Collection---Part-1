@@ -1,5 +1,5 @@
 
-# 🐍 Python Mini Projects Collection - Part 1
+# 🐍 Python Mini Project Collection - Part 1
 
 ## 📌 Project Overview
 This repository contains beginner-friendly Python mini projects created to practice core Python programming concepts such as variables, data types, string manipulation, lists, tuples, calculations, user input handling, and basic problem-solving techniques.
